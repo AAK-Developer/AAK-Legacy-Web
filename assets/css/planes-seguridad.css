@@ -195,3 +195,8 @@
     gap:48px;
   }
 }
+
+/* B81 candidata T2: cuatro tarjetas de plan (Gratis, Esencial, Premium, Pro). Solo se aplica con la clase pricing-grid--four; el diseño de tres columnas no cambia. */
+@media (min-width:901px){
+  .pricing-grid.pricing-grid--four{grid-template-columns:repeat(2,1fr);}
+}
